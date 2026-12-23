@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[4630,["500","static/chunks/500-5d45efbf86b8d36e.js","180","static/chunks/180-856c39b03b4ce6b3.js","877","static/chunks/app/privacy/page-2de613d733058353.js"],"LegalView"]
+3:I[484,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"buildId":"QxegkvYK8P8AYx2Nc7scw","rsc":["$","$1","c",{"children":[["$","$L2",null,{"kind":"privacy"}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null

@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[9563,["500","static/chunks/500-5d45efbf86b8d36e.js","347","static/chunks/347-3da397def8da32f9.js","977","static/chunks/app/contact/page-b635c8a9ae0fe79f.js"],"ContactView"]
+3:I[484,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"buildId":"QxegkvYK8P8AYx2Nc7scw","rsc":["$","$1","c",{"children":[["$","$L2",null,{}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null

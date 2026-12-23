@@ -4,27 +4,27 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#10261f" />
-  <title>Top Performers Consultancy — 4 Live Website Editions</title>
+  <title>Top Performers Consultancy — 5 Live Website Editions</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --pine: #10261f;
       --pine-elev: #17342b;
-      --spruce: #2b5b4b;
+      --spruce: #275847;
       --ochre: #d68a1f;
       --ochre-hover: #bf7814;
-      --canvas: #f8f7f3;
-      --ink: #13221d;
-      --muted: #43554f;
-      --line: #dfdcd2;
+      --canvas: #f3f6f4;
+      --ink: #12211c;
+      --muted: #42544e;
+      --line: #d8e0db;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: "Schibsted Grotesk", system-ui, sans-serif;
-      background: var(--canvas);
+      font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+      background: #ffffff;
       color: var(--ink);
       -webkit-font-smoothing: antialiased;
     }
@@ -32,7 +32,7 @@
       background: var(--pine);
       border-bottom: 3px solid var(--ochre);
       color: #fff;
-      padding: 20px;
+      padding: 18px 20px;
     }
     .wrap { max-width: 1200px; margin: 0 auto; }
     .brand {
@@ -42,7 +42,7 @@
       gap: 16px;
       flex-wrap: wrap;
     }
-    .brand img { height: 40px; width: auto; display: block; }
+    .brand img { height: 38px; width: auto; display: block; }
     .badge {
       font-size: 12px;
       font-weight: 600;
@@ -54,154 +54,123 @@
     main { padding: 36px 20px 64px; }
     h1 {
       margin: 0;
-      font-size: clamp(1.75rem, 4vw, 2.65rem);
-      line-height: 1.15;
+      font-family: "Fraunces", Georgia, serif;
+      font-weight: 500;
+      font-size: clamp(1.85rem, 4.2vw, 2.9rem);
+      line-height: 1.1;
       letter-spacing: -0.025em;
       color: var(--pine);
     }
     .lead {
       margin: 14px 0 0;
       max-width: 760px;
-      font-size: 1rem;
+      font-size: 0.98rem;
       line-height: 1.65;
       color: var(--muted);
     }
-    .flagship {
-      margin-top: 28px;
-      background: var(--pine);
-      border: 2px solid var(--pine);
-      border-top: 4px solid var(--ochre);
-      color: #f7f8f6;
-      padding: 28px;
+    .hero-pair {
       display: grid;
-      grid-template-columns: 1.35fr 0.65fr;
-      gap: 24px;
-      align-items: center;
-      box-shadow: 0 20px 44px -20px rgba(16, 38, 31, 0.35);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      margin-top: 28px;
+    }
+    .flagship {
+      background: var(--pine);
+      border-top: 4px solid var(--ochre);
+      color: #f4f7f5;
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .flagship.light {
+      background: var(--canvas);
+      border: 1px solid #bac7bf;
+      border-top: 4px solid var(--ochre);
+      color: var(--ink);
     }
     .flagship h2 {
       margin: 8px 0 0;
-      font-size: clamp(1.4rem, 3vw, 1.95rem);
-      color: #fff;
-      letter-spacing: -0.02em;
+      font-family: "Fraunces", Georgia, serif;
+      font-weight: 500;
+      font-size: 1.5rem;
+      line-height: 1.2;
+      color: inherit;
     }
     .flagship p {
-      margin: 12px 0 0;
-      font-size: 0.95rem;
-      line-height: 1.65;
-      color: #d7e5df;
+      margin: 10px 0 0;
+      font-size: 0.92rem;
+      line-height: 1.6;
+      color: #c6d8d0;
     }
+    .flagship.light p { color: var(--muted); }
     .flagship ul {
-      margin: 14px 0 0;
+      margin: 14px 0 18px;
       padding: 0 0 0 18px;
-      font-size: 0.88rem;
-      line-height: 1.7;
-      color: #e9f1ed;
+      font-size: 0.86rem;
+      line-height: 1.65;
     }
     .flagship-tag {
-      display: inline-block;
       font-size: 11px;
       font-weight: 700;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.06em;
       text-transform: uppercase;
       color: #e7a03c;
     }
-    .flagship-cta {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      background: var(--pine-elev);
-      border: 1px solid #274c3f;
-      padding: 20px;
-    }
-    .flagship-meta {
-      font-size: 12px;
-      color: #bfd4cb;
-      line-height: 1.55;
-    }
+    .flagship.light .flagship-tag { color: var(--ochre-hover); }
     .grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 22px;
-      margin-top: 26px;
+      margin-top: 24px;
     }
     @media (max-width: 960px) {
-      .flagship { grid-template-columns: 1fr; padding: 22px; }
-      .grid { grid-template-columns: 1fr; gap: 18px; }
+      .hero-pair, .grid { grid-template-columns: 1fr; gap: 18px; }
       header { padding: 16px; }
       .brand img { height: 32px; }
       main { padding: 24px 16px 48px; }
     }
     .card {
       background: #fff;
-      border: 1px solid #c5c1b5;
+      border: 1px solid var(--line);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
     }
     .card-top {
-      padding: 14px 20px;
+      padding: 13px 18px;
       font-size: 12px;
       font-weight: 600;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 8px;
+      border-bottom: 2px solid var(--ochre);
     }
-    .card-top.hybrid-ed {
-      background: var(--pine);
-      border-bottom: 3px solid var(--ochre);
-      color: #e7a03c;
+    .card-top.hybrid-ed { background: var(--pine); color: #e7a03c; }
+    .card-top.white-ed { background: #fff; color: var(--spruce); }
+    .card-top.cypress-ed { background: var(--pine-elev); color: #d7e5df; }
+    .card-body { padding: 20px 18px; }
+    .card-body h2 {
+      margin: 0;
+      font-family: "Fraunces", Georgia, serif;
+      font-weight: 500;
+      font-size: 1.2rem;
+      color: var(--pine);
     }
-    .card-top.white-ed {
-      background: #fff;
-      border-bottom: 3px solid var(--ochre);
-      color: var(--spruce);
-    }
-    .card-top.cypress-ed {
-      background: var(--pine-elev);
-      border-bottom: 3px solid var(--ochre);
-      color: #d7e5df;
-    }
-    .swatches { display: inline-flex; gap: 5px; }
-    .dot {
-      width: 12px;
-      height: 12px;
-      border: 1px solid rgba(0,0,0,0.2);
-      display: inline-block;
-    }
-    .card-body { padding: 22px 20px; }
-    .tag {
-      display: inline-block;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      color: var(--ochre-hover);
-      margin-bottom: 8px;
-    }
-    .card-body h2 { margin: 0; font-size: 1.25rem; color: var(--pine); }
     .card-body p {
       margin: 10px 0 0;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       line-height: 1.6;
       color: var(--muted);
     }
-    .card-body ul {
-      margin: 14px 0 0;
-      padding: 0 0 0 18px;
-      font-size: 0.85rem;
-      line-height: 1.65;
-      color: var(--ink);
-    }
-    .card-foot { padding: 0 20px 22px; }
+    .card-foot { padding: 0 18px 20px; }
     .cta {
       display: block;
       width: 100%;
       text-align: center;
       text-decoration: none;
-      padding: 14px 16px;
-      font-size: 0.94rem;
+      padding: 13px 16px;
+      font-size: 0.92rem;
       font-weight: 600;
       background: var(--ochre);
       color: var(--pine);
@@ -213,144 +182,95 @@
       color: #fff;
     }
     .cta.secondary:hover { background: var(--spruce); }
-    .notes {
-      margin-top: 28px;
-      background: #fff;
-      border: 1px solid #c5c1b5;
-      border-top: 3px solid var(--ochre);
-      color: var(--muted);
-      padding: 20px;
-      font-size: 0.88rem;
-      line-height: 1.65;
-    }
-    .notes strong { color: var(--pine); }
   </style>
 </head>
 <body>
   <header>
     <div class="wrap brand">
-      <img src="./v4/brand/logo-white-horizontal.png" alt="Top Performers Consultancy" />
-      <span class="badge">4 Live Editions · Desktop &amp; Mobile</span>
+      <img src="./v5/brand/logo-white-horizontal.png" alt="Top Performers Consultancy" />
+      <span class="badge">5 Live Editions · Desktop &amp; Mobile</span>
     </div>
   </header>
   <main>
     <div class="wrap">
-      <h1>Compare All 4 Top Performers Website Editions</h1>
+      <h1>Compare All 5 Top Performers Website Editions</h1>
       <p class="lead">
-        All four editions are fully mobile-responsive, bilingual (<strong>EN / العربية</strong> RTL), and route forms + <code>.ics</code> calendar invites directly to <strong>wearetopperformers@gmail.com</strong>.
+        All five editions are mobile-responsive, bilingual (<strong>EN / العربية</strong> RTL), and route forms + <code>.ics</code> calendar invites directly to <strong>wearetopperformers@gmail.com</strong>.
       </p>
 
-      <!-- Highlighted Version 4 — Architectural Monograph & 3D Diagnostic Instrument -->
-      <article class="flagship">
-        <div>
-          <span class="flagship-tag">New · Version 4 — Interactive 3D Diagnostic &amp; Monograph</span>
-          <h2>Interactive 3D P.I.V.O.T.&trade; Operational Excellence Curve + Live 3D GAP Assessment</h2>
-          <p>
-            Turns the Top Performers&trade; wave-arrow into a serious executive consulting instrument integrated across the experience: on the homepage, every inflection point (P, I, V, O, T) is pinned live onto the 3D curve to diagnose friction and required structure; on the Assessment page, the 3D curve dynamically reshapes from your real ratings against the target benchmark.
-          </p>
-          <ul>
-            <li><strong>Interactive 3D Operational Excellence Trajectory</strong> (live 3D-pinned P&middot;I&middot;V&middot;O&middot;T milestone nodes + architectural datum axes + synchronized friction &rarr; architecture briefing)</li>
-            <li><strong>Live 3D GAP Curve in Organizational Assessment</strong> (starts at 0/5 rated; reshapes dynamically against the Target Benchmark as you score each pillar)</li>
-            <li><strong>Full-Bleed Accreditations &amp; Credentials Ticker</strong> (AUC, City College Oxford, ICF, AASTMT MBA, IOE, Himed, P.I.V.O.T.&trade;, Public Programs — glides continuously &amp; illuminates on hover)</li>
-            <li><strong>Bound P.I.V.O.T.&trade; Architectural Blueprint</strong> (sticky serif monogram, interactive 5-layer stack &amp; expandable executive folio drawers)</li>
-          </ul>
-        </div>
-        <div class="flagship-cta">
-          <div class="swatches" style="margin-bottom:4px;">
-            <span class="dot" style="background:#f8f7f3"></span>
-            <span class="dot" style="background:#10261f;border-color:#274c3f"></span>
-            <span class="dot" style="background:#2b5b4b;border-color:#274c3f"></span>
-            <span class="dot" style="background:#d68a1f"></span>
+      <div class="hero-pair">
+        <article class="flagship light">
+          <div>
+            <span class="flagship-tag">New · Version 5 — Clean-Slate Pro Design Skill</span>
+            <h2>Architectural Drafting Studio + The P.I.V.O.T.&trade; Inflection Axis</h2>
+            <p>
+              Built 100% from scratch by a clean-slate agent given only the business brief and Nick Cornelius's <strong>Pro Design</strong> skill—zero reference to Editions 1–4. Samples Mineral Chalk (<code>#F6F7F5</code>), Deep Pine Ink (<code>#16231E</code>), Nile Viridian (<code>#2E614E</code>), and Burnished Brass (<code>#B67C32</code>) straight from Marwa's emblem, paired with unified <em>IBM Plex Serif / Sans / Arabic</em> typography.
+            </p>
+            <ul>
+              <li><strong>The P.I.V.O.T.&trade; Inflection Axis</strong> (animated vector trajectory from informal oscillation to rising brass institutional clarity, mirrored in RTL)</li>
+              <li><strong>Quiet editorial architecture:</strong> matted founder portrait plate, interactive P.I.V.O.T.&trade; Blueprint Ledger, horizontal scale rows, Phase I / II pricing toggle</li>
+              <li><strong>Custom first-party tools:</strong> Cairo Sun&ndash;Thu booking desk with instant <code>.ics</code> invite &amp; zero-prefill <code>0/5</code> Readiness Assessment</li>
+            </ul>
           </div>
-          <a class="cta" href="./v4/">Open Version 4 (3D Diagnostic) &rarr;</a>
-          <p class="flagship-meta">
-            Includes every agreed refinement: Real Transformations band, Dark Cypress Founder Feature + 4 philosophy pillars, zero pre-filled Assessment answers, strict 35–50 scope, and live availability notice.
-          </p>
-        </div>
-      </article>
+          <a class="cta" href="./v5/">Open Version 5 (Clean-Slate Pro Design) &rarr;</a>
+        </article>
+
+        <article class="flagship">
+          <div>
+            <span class="flagship-tag">Version 4 — Split-Folio 3D Diagnostic</span>
+            <h2>Warm Limestone + Full-Bleed Deep Cypress 3D Operational Trajectory</h2>
+            <p>
+              Asymmetric 50/50 Split-Folio Hero pairing Warm Limestone typography on the left with a full-bleed Deep Cypress 3D P.I.V.O.T.&trade; curve on the right, full-bleed dark brass Credentials ticker, and bound P.I.V.O.T.&trade; Monograph drawers.
+            </p>
+            <ul>
+              <li><strong>Interactive 3D Operational Excellence Curve</strong> + live 3D GAP Assessment visualizer</li>
+              <li><strong>Full-bleed Deep Cypress &amp; Brass Credentials Ticker</strong></li>
+              <li><strong>Bound Architectural P.I.V.O.T.&trade; Blueprint</strong> with sticky serif monogram</li>
+            </ul>
+          </div>
+          <a class="cta" href="./v4/">Open Version 4 (Split-Folio 3D) &rarr;</a>
+        </article>
+      </div>
 
       <div class="grid">
         <article class="card">
           <div>
-            <div class="card-top hybrid-ed">
-              <span>Edition C &mdash; Hybrid Executive</span>
-              <span class="swatches">
-                <span class="dot" style="background:#10261f"></span>
-                <span class="dot" style="background:#f8f7f3"></span>
-                <span class="dot" style="background:#d68a1f"></span>
-              </span>
-            </div>
+            <div class="card-top hybrid-ed"><span>Edition C &mdash; Hybrid Executive</span></div>
             <div class="card-body">
-              <span class="tag">Editorial Portrait Hero</span>
               <h2>Dark Executive + Warm Editorial</h2>
-              <p>Edition B's dark Cypress executive authority paired with Warm Off-White (<code>#F8F7F3</code>) &amp; clean White reading bands, Marwa's hero portrait, and all ChatGPT refinements.</p>
-              <ul>
-                <li>Real Transformations &amp; Track Record band</li>
-                <li>Dark Cypress Founder Feature + 4 Philosophical Pillars</li>
-                <li>Zero pre-selected Assessment answers + strict 35–50 scope</li>
-              </ul>
+              <p>Deep Cypress portrait Hero alternating with Warm Off-White &amp; clean White reading bands, Transformations band, Dark Founder Feature, and all ChatGPT refinements.</p>
             </div>
           </div>
           <div class="card-foot">
-            <a class="cta secondary" href="./hybrid/">Open Edition C (Hybrid Executive) &rarr;</a>
+            <a class="cta secondary" href="./hybrid/">Open Edition C &rarr;</a>
           </div>
         </article>
 
         <article class="card">
           <div>
-            <div class="card-top white-ed">
-              <span>Edition A &mdash; White Primary</span>
-              <span class="swatches">
-                <span class="dot" style="background:#ffffff"></span>
-                <span class="dot" style="background:#10261f"></span>
-                <span class="dot" style="background:#d68a1f"></span>
-              </span>
-            </div>
+            <div class="card-top white-ed"><span>Edition A &mdash; White Primary</span></div>
             <div class="card-body">
-              <span class="tag">Bright &amp; Editorial</span>
               <h2>Architectural White &amp; Deep Cypress</h2>
-              <p>Crisp white primary canvas across opening heroes paired with a Deep Cypress Green navbar, structural green backplanes, and unified <code>#d68a1f</code> orange CTAs.</p>
-              <ul>
-                <li>Airy white-first impression across every route</li>
-                <li>Deep Cypress navbar &amp; P.I.V.O.T.&trade; centerpiece</li>
-                <li>Full EN/AR RTL &amp; mobile responsiveness</li>
-              </ul>
+              <p>Crisp white primary canvas across opening heroes paired with a Deep Cypress navbar, structural green backplanes, and unified <code>#d68a1f</code> orange CTAs.</p>
             </div>
           </div>
           <div class="card-foot">
-            <a class="cta secondary" href="./white/">Open Edition A (White Primary) &rarr;</a>
+            <a class="cta secondary" href="./white/">Open Edition A &rarr;</a>
           </div>
         </article>
 
         <article class="card">
           <div>
-            <div class="card-top cypress-ed">
-              <span>Edition B &mdash; Dark Cypress Primary</span>
-              <span class="swatches">
-                <span class="dot" style="background:#10261f"></span>
-                <span class="dot" style="background:#ffffff"></span>
-                <span class="dot" style="background:#d68a1f"></span>
-              </span>
-            </div>
+            <div class="card-top cypress-ed"><span>Edition B &mdash; Dark Cypress Primary</span></div>
             <div class="card-body">
-              <span class="tag">Original Executive</span>
               <h2>Deep Cypress Executive</h2>
-              <p>Full Deep Cypress Green opening heroes across every page with an elevated dark P.I.V.O.T.&trade; panel and crisp white editorial reading bands below.</p>
-              <ul>
-                <li>Bold boardroom green authority from the first fold</li>
-                <li>Unified <code>#d68a1f</code> orange CTAs throughout</li>
-                <li>Full EN/AR RTL &amp; mobile responsiveness</li>
-              </ul>
+              <p>Full Deep Cypress opening heroes across every page with an elevated dark P.I.V.O.T.&trade; centerpiece and clean editorial bands below.</p>
             </div>
           </div>
           <div class="card-foot">
-            <a class="cta secondary" href="./cypress/">Open Edition B (Dark Cypress) &rarr;</a>
+            <a class="cta secondary" href="./cypress/">Open Edition B &rarr;</a>
           </div>
         </article>
-      </div>
-
-      <div class="notes">
-        <strong>Preview Tip:</strong> In <strong>Version 4 (3D Diagnostic)</strong>, click any pinned <strong>P / I / V / O / T</strong> inflection point directly on the 3D curve to inspect the operational bottleneck and installed architecture for that phase—then click <strong>Run Live 3D Assessment</strong> and rate the 5 pillars to watch your company's 3D maturity curve reshape in real time against the target benchmark.
       </div>
     </div>
   </main>
